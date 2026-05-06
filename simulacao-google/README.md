@@ -11,14 +11,6 @@ Este projeto é uma recriação da interface da página inicial do Google, desen
 
 ---
 
-## 📸 Preview do projeto
-
-![Preview do projeto](img/preview.png)
-
-> _Adicione uma imagem do projeto na pasta `img` com o nome `preview.png` para exibir aqui._
-
----
-
 ## 📂 Estrutura do projeto
 
 ```
