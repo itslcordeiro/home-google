@@ -1,6 +1,6 @@
-# 🎉 Indecor Evento
+# 🔍 Simulação da Página Inicial do Google
 
-Projeto web desenvolvido com foco em apresentação de eventos, utilizando HTML e CSS para criação de uma interface moderna, responsiva e visualmente atrativa.
+Este projeto é uma recriação da interface da página inicial do Google, desenvolvido com foco em prática de HTML e CSS, replicando o layout, estrutura e estilo visual do site original.
 
 ---
 
@@ -15,21 +15,21 @@ Projeto web desenvolvido com foco em apresentação de eventos, utilizando HTML 
 
 ![Preview do projeto](img/preview.png)
 
-> _Adicione uma imagem do projeto dentro da pasta `img` com o nome `preview.png` para aparecer aqui._
+> _Adicione uma imagem do projeto na pasta `img` com o nome `preview.png` para exibir aqui._
 
 ---
 
 ## 📂 Estrutura do projeto
 
 ```
-indecor-evento/
+simulacao-google/
 │
 ├── index.html
 ├── README.md
 ├── css/
 │   └── style.css
 ├── img/
-│   └── (imagens do projeto)
+│   └── (imagens utilizadas)
 ```
 
 ---
@@ -48,7 +48,7 @@ git clone https://github.com/itslcordeiro/indecor-evento.git
 cd indecor-evento
 ```
 
-3. Abra o arquivo:
+3. Abra o arquivo no navegador:
 
 ```
 index.html
@@ -56,33 +56,48 @@ index.html
 
 ---
 
-## 🎯 Funcionalidades
+## 🎯 Objetivo do projeto
 
-- 📱 Layout responsivo
-- 🎨 Design moderno
-- 🖼️ Seção de apresentação do evento
-- 📌 Organização visual clara
+- Praticar estruturação com HTML
+- Trabalhar estilização com CSS
+- Reproduzir interfaces reais
+- Melhorar habilidades de front-end
+
+---
+
+## ✨ Funcionalidades
+
+- 🔍 Barra de pesquisa estilizada
+- 🎨 Layout centralizado semelhante ao original
+- 📱 Estrutura simples e limpa
+- 🖼️ Elementos visuais inspirados no Google
 
 ---
 
 ## 📌 Melhorias futuras
 
-- Adicionar JavaScript para interações
-- Criar formulário funcional
-- Melhorar acessibilidade
+- Adicionar funcionalidade real de busca
+- Tornar totalmente responsivo
+- Implementar interações com JavaScript
 
 ---
 
 ## 👨‍💻 Autor
 
 Desenvolvido por **Leonardo Cordeiro Andrade**
-🔗 GitHub: https://github.com/itslcordeiro
+🔗 https://github.com/itslcordeiro
+
+---
+
+## ⚠️ Aviso
+
+Este projeto é apenas para fins educacionais e não possui vínculo com a Google.
 
 ---
 
 ## ⭐ Contribuição
 
-Sinta-se à vontade para contribuir com melhorias ou sugestões!
+Contribuições são bem-vindas!
 
 ---
 
